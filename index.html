@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Azan Khan — Cybersecurity Technician &amp; Software Developer</title>
+  <meta name="description" content="Portfolio of Azan Khan — Cybersecurity Technician & Software Developer building live websites, custom software, and fixing & securing systems." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;600&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <canvas id="bg-canvas" aria-hidden="true"></canvas>
+
+  <header class="navbar">
+    <a href="#hero" class="logo">&lt;<span>AzanKhan</span> /&gt;</a>
+    <nav class="nav-links">
+      <a href="#what-i-do">What I Do</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#stats">GitHub</a>
+      <a href="#contact" class="nav-cta">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <section id="hero" class="hero reveal">
+      <div class="badge">Cybersecurity Technician &amp; Software Developer</div>
+      <h1>Hi, I'm <span class="gradient-text">Azan Khan</span></h1>
+      <p class="typing-line">
+        <span class="prompt">$</span>
+        <span id="typed-text"></span><span class="cursor">|</span>
+      </p>
+      <p class="hero-sub">
+        I build live websites, create custom software &amp; Python tools, troubleshoot and fix broken systems, and work in cybersecurity, Linux, and networking.
+      </p>
+      <div class="hero-actions">
+        <a href="#what-i-do" class="btn btn-primary">What I Do</a>
+        <a href="#projects" class="btn btn-secondary">View Projects</a>
+        <a href="https://github.com/icecoldvibe" id="github-hero-link" target="_blank" rel="noopener" class="btn btn-secondary">GitHub</a>
+      </div>
+    </section>
+
+    <section id="what-i-do" class="section reveal">
+      <h2 class="section-title">What I Do</h2>
+      <div class="services-grid">
+        <article class="card glass service-card">
+          <span class="service-tag">01 // Web</span>
+          <h3>Live Websites &amp; Web Apps</h3>
+          <p>
+            I design, build, and deploy fast, responsive live websites and web applications from scratch — ready for real users.
+          </p>
+        </article>
+        <article class="card glass service-card">
+          <span class="service-tag">02 // Software</span>
+          <h3>Software &amp; Python Tools</h3>
+          <p>
+            I develop practical software, CLI utilities, and automation scripts in Python and JavaScript to solve real-world problems.
+          </p>
+        </article>
+        <article class="card glass service-card">
+          <span class="service-tag">03 // Repair &amp; Debug</span>
+          <h3>Fixing &amp; Troubleshooting</h3>
+          <p>
+            I diagnose bugs, repair broken codebases, fix configuration/network issues, and get websites and systems running smoothly again.
+          </p>
+        </article>
+        <article class="card glass service-card">
+          <span class="service-tag">04 // Security</span>
+          <h3>Cybersecurity Technician</h3>
+          <p>
+            I apply Linux administration, networking (TCP/IP, DNS, HTTP), log analysis, and Information Security fundamentals to harden systems.
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <section id="skills" class="section reveal">
+      <h2 class="section-title">Core Skills &amp; Stack</h2>
+      <div class="skills-grid">
+        <div class="skill-pill">Python</div>
+        <div class="skill-pill">Linux</div>
+        <div class="skill-pill">Networking (TCP/IP, DNS, HTTP)</div>
+        <div class="skill-pill">Information Security</div>
+        <div class="skill-pill">Cybersecurity Operations</div>
+        <div class="skill-pill">Bash / Shell Scripting</div>
+        <div class="skill-pill">Web Development (HTML, CSS, JS)</div>
+        <div class="skill-pill">Debugging &amp; System Repair</div>
+        <div class="skill-pill">OWASP Fundamentals</div>
+        <div class="skill-pill">Git &amp; GitHub</div>
+        <div class="skill-pill">Docker</div>
+        <div class="skill-pill">Automation &amp; APIs</div>
+      </div>
+    </section>
+
+    <section id="projects" class="section reveal">
+      <div class="section-header">
+        <h2 class="section-title">Repositories &amp; Projects</h2>
+        <span id="repo-status" class="repo-status">Syncing with GitHub...</span>
+      </div>
+      <div id="projects-grid" class="projects-grid">
+        <!-- Live GitHub repos load here; fallback cards shown if 0 public repos -->
+      </div>
+    </section>
+
+    <section id="stats" class="section reveal">
+      <h2 class="section-title">GitHub Activity</h2>
+      <div class="stats-grid">
+        <div class="card glass stat-card">
+          <span class="stat-label">Public Repos</span>
+          <span id="stat-repos" class="stat-value">—</span>
+        </div>
+        <div class="card glass stat-card">
+          <span class="stat-label">Followers</span>
+          <span id="stat-followers" class="stat-value">—</span>
+        </div>
+        <div class="card glass stat-card">
+          <span class="stat-label">Following</span>
+          <span id="stat-following" class="stat-value">—</span>
+        </div>
+      </div>
+      <div class="graph-wrap card glass">
+        <img
+          id="activity-graph-img"
+          src="https://github-readme-activity-graph.vercel.app/graph?username=icecoldvibe&theme=tokyo-night&bg_color=0f172a&color=38bdf8&line=6366f1&point=ffffff&area=true&hide_border=true"
+          alt="GitHub Contribution Activity Graph"
+          loading="lazy"
+        />
+      </div>
+    </section>
+
+    <section id="contact" class="section reveal">
+      <div class="card glass contact-card">
+        <h2>Need a Website, Software, or Security Help?</h2>
+        <p>I build live websites, write software, fix broken systems, and work on cybersecurity. Let's connect on GitHub.</p>
+        <a href="https://github.com/icecoldvibe" id="github-contact-link" target="_blank" rel="noopener" class="btn btn-primary">
+          Connect on GitHub
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>Built by <a href="https://github.com/icecoldvibe" id="github-footer-link" target="_blank" rel="noopener">Azan Khan</a></p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
